@@ -4,13 +4,13 @@
   "description": "Protocol Buffers for Node.js",
   "repository": {
     "type": "git",
-    "url": "https://git.bagelcode.com/protobuf/protocol-buffers"
+    "url": "https://github.com/zhang391239/protocol-buffers-schema.git"
   },
   "dependencies": {
     "brfs": "^1.4.0",
     "generate-function": "^2.0.0",
     "generate-object-property": "^1.2.0",
-    "protocol-buffers-schema": "git+http://duoduo:glpat-qQetyWAABxNDJFbAy-bo@47.108.197.154/protobuf/protocol-buffers-schema.git#2cb4a01c6c2f560805a4aa895d106300e664f487"
+    "protocol-buffers-schema": "git+https://github.com/zhang391239/protocol-buffers-schema.git#master"
   },
   "devDependencies": {
     "standard": "^5.4.1",
