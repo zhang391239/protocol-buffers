@@ -1,0 +1,7 @@
+message Map {
+  map<string, map<string, string>> foo = 1;
+}
+
+message MapWithIntKey {
+  map<int32, string> foo = 1;
+}

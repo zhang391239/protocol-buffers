@@ -1,0 +1,38 @@
+message Value1 {
+  required string str_val = 1;
+}
+
+message Value2 {
+  required int32 int_val = 2;
+}
+
+message Value3 {
+  required string new_str = 1;
+}
+
+message Select {
+  required uint32 type = 1;
+  select (type) {
+    1: Value1;
+    2: Value2;
+  } value = 2;
+  optional int32 sentinel = 3;
+}
+
+message SelectV2 {
+  required uint32 type = 1;
+  select (type) {
+    1: Value1;
+    2: Value2;
+    3: Value3;
+  } value = 2;
+  optional int32 sentinel = 3;
+}
+
+message NestSelect {
+  optional uint32 type = 1;
+  select (type) {
+    1: Select;
+    2: Value2;
+  } value = 2;
+}

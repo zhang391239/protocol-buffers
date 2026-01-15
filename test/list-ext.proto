@@ -1,0 +1,5 @@
+message List {
+  list<string> data1 = 1;
+  list<list<string>> data2 = 2;
+  list<list<list<string>>> data3 = 3;
+}

@@ -1,0 +1,52 @@
+{
+  "name": "protocol-buffers",
+  "version": "3.1.8-custom",
+  "description": "Protocol Buffers for Node.js",
+  "repository": {
+    "type": "git",
+    "url": "https://git.bagelcode.com/protobuf/protocol-buffers"
+  },
+  "dependencies": {
+    "brfs": "^1.4.0",
+    "generate-function": "^2.0.0",
+    "generate-object-property": "^1.2.0",
+    "protocol-buffers-schema": "git+http://duoduo:glpat-qQetyWAABxNDJFbAy-bo@47.108.197.154/protobuf/protocol-buffers-schema.git#2cb4a01c6c2f560805a4aa895d106300e664f487"
+  },
+  "devDependencies": {
+    "standard": "^5.4.1",
+    "tape": "^3.0.3"
+  },
+  "scripts": {
+    "test": "standard && tape test/*.js",
+    "bench": "node bench"
+  },
+  "browserify": {
+    "transform": [
+      "brfs"
+    ]
+  },
+  "bugs": {
+    "url": "https://git.bagelcode.com/protobuf/protocol-buffers/issues"
+  },
+  "homepage": "https://git.bagelcode.com/protobuf/protocol-buffers",
+  "main": "index.js",
+  "directories": {
+    "test": "test"
+  },
+  "keywords": [
+    "protobuf",
+    "protocol",
+    "buffers",
+    "protocolbuffers",
+    "encode",
+    "decode",
+    "google",
+    "serialize",
+    "parse",
+    "levelup",
+    "encodings",
+    "encoding"
+  ],
+  "author": "Mathias Buus",
+  "license": "MIT"
+}

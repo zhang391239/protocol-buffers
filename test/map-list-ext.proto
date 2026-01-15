@@ -1,0 +1,4 @@
+message MapList {
+  list<map<uint32,bool>> data1 = 1;
+  map<string,list<uint32>> data2 = 2;
+}
